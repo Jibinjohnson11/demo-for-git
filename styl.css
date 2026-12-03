@@ -1,0 +1,14 @@
+.card {
+    width: 300px;
+    padding: 25px;
+    background: #252827;
+    color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    background: #086B5B;
+}
